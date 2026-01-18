@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small polished defaults */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* polygon hover effect */
+svg polygon {
+  transition: fill 220ms ease, transform 150ms ease;
+}
+svg polygon:hover {
+  transform: translateY(-2px);
+  filter: drop-shadow(0 6px 10px rgba(0,0,0,0.08));
+}
